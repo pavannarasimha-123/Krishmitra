@@ -1,0 +1,44 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Noto+Sans:wght@400;500;600;700&display=swap');
+
+@theme {
+  /* Earthy, agricultural palette -- deliberately not the generic
+     cream/terracotta AI-default combo. */
+  --color-soil-950: #241a12;
+  --color-soil-800: #4a3423;
+  --color-soil-600: #6b4226;
+  --color-forest-900: #1d3320;
+  --color-forest-700: #2f5233;
+  --color-forest-500: #4a7a4f;
+  --color-forest-100: #e4efe3;
+  --color-wheat-50: #fbf6ea;
+  --color-wheat-100: #f5ecd8;
+  --color-harvest-500: #e8a33d;
+  --color-harvest-600: #cc8828;
+  --color-clay-500: #b1552f;
+
+  --font-display: 'Baloo 2', 'Segoe UI', sans-serif;
+  --font-body: 'Noto Sans', 'Segoe UI', sans-serif;
+}
+
+html {
+  -webkit-tap-highlight-color: transparent;
+}
+
+body {
+  font-family: var(--font-body);
+  background-color: var(--color-wheat-50);
+  color: var(--color-soil-950);
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+button, a, input, select {
+  font-size: 1rem;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+}

@@ -1,0 +1,37 @@
+fertilizer_name,crop_type,price_per_kg,price_per_bag_50kg,days_to_visible_effect,organic_alternative,application_notes
+Urea,rice,6,300,7-10 days,Compost + cow dung manure,Apply in 2-3 split doses after transplanting; avoid application before heavy rain
+Urea,wheat,6,300,7-10 days,Compost + cow dung manure,Apply after first irrigation (crown root stage)
+Urea,maize,6,300,7-10 days,Compost + cow dung manure,Split dose at sowing and knee-high stage
+Urea,cotton,6,300,10-12 days,Vermicompost,Apply at squaring stage in split doses
+Urea,sugarcane,6,300,10-14 days,Farmyard manure,Apply at planting and again at tillering
+Urea,mungbean,6,300,7-10 days,Compost,Small starter dose only; legumes fix their own nitrogen
+Urea,banana,6,300,10-12 days,Vermicompost + neem cake,Apply monthly in small doses around the base
+Urea,mango,6,300,14-18 days,Farmyard manure,Apply in a ring around the drip line before monsoon
+Urea,grapes,6,300,10-14 days,Vermicompost,Apply post-pruning in split doses
+Urea,coffee,6,300,14-18 days,Compost + neem cake,Apply at the start and end of monsoon
+Urea,coconut,6,300,14-21 days,Farmyard manure,Apply in a basin around the trunk twice a year
+Urea,jute,6,300,7-10 days,Compost,Apply 20-25 days after sowing
+DAP,rice,27,1350,10-15 days,Vermicompost,Apply as basal dose at time of sowing/transplanting
+DAP,wheat,27,1350,10-15 days,Vermicompost,Apply full dose at sowing as basal fertilizer
+DAP,maize,27,1350,10-15 days,Vermicompost,Apply as basal dose at sowing
+DAP,cotton,27,1350,12-15 days,Bone meal,Apply as basal dose before sowing
+DAP,mungbean,27,1350,10-12 days,Vermicompost,Small basal dose at sowing
+DAP,coffee,27,1350,15-20 days,Bone meal,Apply as basal dose before monsoon
+DAP,jute,27,1350,10-12 days,Vermicompost,Apply as basal dose at sowing
+SSP,wheat,10,500,12-16 days,Rock phosphate compost,Apply as basal dose at sowing
+SSP,sugarcane,10,500,14-18 days,Rock phosphate compost,Apply as basal dose at planting
+SSP,mango,10,500,15-20 days,Bone meal,Apply once a year before flowering
+SSP,grapes,10,500,12-16 days,Bone meal,Apply as basal dose post-pruning
+SSP,mungbean,10,500,10-14 days,Rock phosphate compost,Apply as basal dose at sowing
+SSP,banana,10,500,12-16 days,Bone meal,Apply at planting time
+SSP,coconut,10,500,15-20 days,Bone meal,Apply in basin twice a year
+MOP,rice,17,850,10-14 days,Wood ash + compost,Apply as basal dose and top-dress at panicle stage
+MOP,maize,17,850,10-14 days,Wood ash + compost,Apply as basal dose at sowing
+MOP,cotton,17,850,12-16 days,Wood ash,Apply at flowering/boll stage
+MOP,sugarcane,17,850,12-16 days,Wood ash + compost,Apply at planting and earthing-up
+MOP,banana,17,850,10-14 days,Wood ash,"Apply monthly in small splits; bananas are heavy potash feeders"
+MOP,mango,17,850,14-18 days,Wood ash,Apply once a year before flowering
+MOP,grapes,17,850,12-16 days,Wood ash,Apply post-harvest pruning stage
+MOP,coffee,17,850,14-18 days,Wood ash + compost,Apply at end of monsoon
+MOP,coconut,17,850,14-20 days,Wood ash,Apply in basin twice a year
+MOP,jute,17,850,10-14 days,Wood ash,Apply 25-30 days after sowing
