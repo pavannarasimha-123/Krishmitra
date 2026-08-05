@@ -17,7 +17,7 @@ app = FastAPI(title="KrishiMitra API")
 
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["*"],  # tighten to your real frontend origin in production
+    allow_origins=["https://krishimitra-app.onrender.com"],  # tighten to your real frontend origin in production
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
